@@ -14056,6 +14056,91 @@
     "time": null,
     "url": "https://www.instagram.com/reel/C9usmjpOIyf/?igsh=MXY4bHp5Y2IyaG56dA=="
   },
+  "ubpliinykw": {
+    "date_created": 1797946684.410518,
+    "date_updated": 1797946684.410536,
+    "igcode": null,
+    "ingredients": [
+      {
+        "amount": "2 cups",
+        "ingredient": "cherry tomatoes"
+      },
+      {
+        "amount": "2 540 ml cans",
+        "ingredient": "chickpeas"
+      },
+      {
+        "amount": "5 cloves",
+        "ingredient": "garlic, sliced thin"
+      },
+      {
+        "amount": "1/4 cups",
+        "ingredient": "fresh oregano (1 tbs dried)"
+      },
+      {
+        "amount": "1 tbsp",
+        "ingredient": "honey"
+      },
+      {
+        "amount": "2 strips",
+        "ingredient": "lemon peel"
+      },
+      {
+        "amount": "dash",
+        "ingredient": "red chilli flakes"
+      },
+      {
+        "amount": "1/4 cup",
+        "ingredient": "extra virgin olive oil"
+      },
+      {
+        "amount": "1 tsp",
+        "ingredient": "salt"
+      },
+      {
+        "amount": "1 tsp",
+        "ingredient": "pepper"
+      },
+      {
+        "amount": "8 oz",
+        "ingredient": "feta cut into 4 thinner blocks"
+      },
+      {
+        "amount": "garnish with",
+        "ingredient": "fresh oregano or basil"
+      }
+    ],
+    "meta": {
+      "carb_type": [
+        "legumes"
+      ],
+      "cuisine": "mediterranean",
+      "language": "en",
+      "meal_type": "main",
+      "meat_type": [
+        "vegetarian"
+      ],
+      "temperature": "warm"
+    },
+    "name": "Baked Chickpeas with Tomatoes and Feta",
+    "nutrition": [],
+    "people": null,
+    "preparation": [
+      "Preheat the oven to 450°F.",
+      "In a baking dish, add the cherry tomatoes, chickpeas, garlic, virgin olive oil, salt, oregano, pepper, honey, and lemon peel. Mix well to evenly coat everything.",
+      "Roast for 25 minutes, until the tomatoes begin to burst and everything is hot and bubbling.",
+      "Remove the dish from the oven.",
+      "Nestle the feta blocks among the tomatoes and chickpeas.",
+      "Return to the oven and bake for another 10–15 minutes, until the feta is warmed through and soft.",
+      "Place under the broiler for 2–4 minutes, watching closely, until the top is lightly browned.",
+      "Top with fresh oregano and hot honey, then serve with toast (or baguette).",
+      "Enjoy!"
+    ],
+    "remarks": null,
+    "thumbnail": "https://theeastcoastkitchen.com/wp-content/uploads/2026/02/Baked-Feta-Tomato-Chickpeas-05-edited-scaled.jpg",
+    "time": 60,
+    "url": "https://theeastcoastkitchen.com/baked-chickpeas-with-tomato-and-feta-one-pan-weeknight-win/"
+  },
   "uhwdlxgfig": {
     "date_created": 1739734202.309091,
     "date_updated": 1739734202.309091,
