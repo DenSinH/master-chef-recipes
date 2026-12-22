@@ -3745,6 +3745,129 @@
     "time": null,
     "url": "https://www.instagram.com/reel/C8T6VAvo6Qv/?igsh=bWkwajRmMzNzbHI2"
   },
+  "fvtltzcbcu": {
+    "date_created": 1797946850.48517,
+    "date_updated": 1797946850.485191,
+    "igcode": null,
+    "ingredients": [
+      {
+        "amount": null,
+        "ingredient": "# Marinade"
+      },
+      {
+        "amount": "2.5 tbsp",
+        "ingredient": "miso paste"
+      },
+      {
+        "amount": "3 tbsp",
+        "ingredient": "soy sauce"
+      },
+      {
+        "amount": "1 tbsp",
+        "ingredient": "mirin"
+      },
+      {
+        "amount": "1 tsp",
+        "ingredient": "sesame oil"
+      },
+      {
+        "amount": "1 tbsp",
+        "ingredient": "minced garlic"
+      },
+      {
+        "amount": null,
+        "ingredient": "# Rice Cooker"
+      },
+      {
+        "amount": "2/3 cups",
+        "ingredient": "jasmine rice, uncooked/raw"
+      },
+      {
+        "amount": "1/3 cup",
+        "ingredient": "beef bone broth"
+      },
+      {
+        "amount": "7 oz",
+        "ingredient": "atlantic farm raised salmon, skinless, raw"
+      },
+      {
+        "amount": "10",
+        "ingredient": "large napa cabbage leaves"
+      },
+      {
+        "amount": "1/2 cup",
+        "ingredient": "peeled edamame"
+      },
+      {
+        "amount": "1 cup",
+        "ingredient": "white beech mushrooms"
+      },
+      {
+        "amount": null,
+        "ingredient": "# Topping"
+      },
+      {
+        "amount": "2",
+        "ingredient": "pan-fried eggs"
+      },
+      {
+        "amount": null,
+        "ingredient": "salt and pepper to taste"
+      },
+      {
+        "amount": "1/3 second",
+        "ingredient": "spray oil"
+      },
+      {
+        "amount": "2",
+        "ingredient": "green onions"
+      }
+    ],
+    "meta": {
+      "carb_type": [
+        "rice"
+      ],
+      "cuisine": "japanese",
+      "language": "en",
+      "meal_type": "main",
+      "meat_type": [
+        "fish"
+      ],
+      "temperature": "warm"
+    },
+    "name": "Rice Cooker Miso Salmon",
+    "nutrition": [
+      {
+        "amount": "40g",
+        "group": "Protein"
+      },
+      {
+        "amount": "63g",
+        "group": "Carbs"
+      },
+      {
+        "amount": "25g",
+        "group": "Fat"
+      },
+      {
+        "amount": "659",
+        "group": "Calories"
+      }
+    ],
+    "people": 2,
+    "preparation": [
+      "Chop your napa cabbage leaves and green onions into small pieces.",
+      "In a bowl mix together miso paste, soy sauce, mirin, sesame oil, and minced garlic to make your marinade.",
+      "Wash your rice.",
+      "In your rice cooker add your washed rice, beef bone broth, salmon covered with the marinade, napa cabbage, edamame, and white beach mushrooms and cook for 20 minutes.",
+      "In a pan coated with spray oil, fry two sunny side up eggs season with salt and pepper to taste .",
+      "Once cooked mix together the rice with a spoon, take out half a portion of the mixed salmon rice, add one of the eggs, and top it off with half of the green onions and enjoy!"
+    ],
+    "remarks": null,
+    "thumbnail": null,
+    "time": 20,
+    "url": "https://www.instagram.com/p/Dg5Kt0oj9F_/"
+  },
   "gcigxtstsw": {
     "date_created": 1730477617.894069,
     "date_updated": 1730477617.894069,
