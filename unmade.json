@@ -15066,6 +15066,81 @@
     "time": null,
     "url": "https://www.instagram.com/reel/C9usmjpOIyf/?igsh=MXY4bHp5Y2IyaG56dA=="
   },
+  "uayrvhjyct": {
+    "date_created": 1798099042.413774,
+    "date_updated": 1798099042.413795,
+    "igcode": null,
+    "ingredients": [
+      {
+        "amount": "6",
+        "ingredient": "Speculoos koekjes"
+      },
+      {
+        "amount": "20 g",
+        "ingredient": "boter"
+      },
+      {
+        "amount": "250 ml",
+        "ingredient": "slagroom"
+      },
+      {
+        "amount": "200 g",
+        "ingredient": "naturel roomkaas"
+      },
+      {
+        "amount": "50 g",
+        "ingredient": "poedersuiker"
+      },
+      {
+        "amount": "75 g",
+        "ingredient": "Speculoospasta"
+      },
+      {
+        "amount": null,
+        "ingredient": "# Toppings"
+      },
+      {
+        "amount": "1 el",
+        "ingredient": "Speculoospasta"
+      },
+      {
+        "amount": null,
+        "ingredient": "slagroom"
+      },
+      {
+        "amount": "4",
+        "ingredient": "Speculooskoekjes"
+      }
+    ],
+    "meta": {
+      "carb_type": [
+        "other"
+      ],
+      "cuisine": "other",
+      "language": "nl",
+      "meal_type": "dessert",
+      "meat_type": [
+        "vegetarian"
+      ],
+      "temperature": "cold"
+    },
+    "name": "Speculoos toetje in een glas",
+    "nutrition": [],
+    "people": 4,
+    "preparation": [
+      "Maal de speculooskoekjes in een hakmolentje fijn en smelt de boter.",
+      "Meng de koekjes met de boter en schep de koekkruimels in de glaasjes.",
+      "Doe de slagroom, roomkaas, poedersuiker en Speculoospasta in de kom van de mixer en klop tot een luchtige mousse.",
+      "Spatel de mousse in de glasjes en zet de toetjes minimaal 2 uur in de koelkast om licht op te stijven.",
+      "Verwarm de lepel Speculoospasta in een steelpannetje zodat de pasta vloeibaarder wordt.",
+      "Spuit een toef slagroom in ieder glas.",
+      "Drizzle daar een beetje Speculoospasta overheen en steek in ieder glas een Speculooskoekje."
+    ],
+    "remarks": null,
+    "thumbnail": "https://ohmyfoodness.nl/wp-content/uploads/2024/10/Speculoostoetje.webp",
+    "time": 150,
+    "url": "https://ohmyfoodness.nl/speculoos-toetje-in-een-glas/"
+  },
   "ubpliinykw": {
     "date_created": 1797946684.410518,
     "date_updated": 1797946684.410536,
